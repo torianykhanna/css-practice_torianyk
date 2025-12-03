@@ -1,0 +1,62 @@
+.person {
+  box-sizing: border-box;
+  width: $card-width;
+  margin: 30px;
+}
+
+.extra {
+  opacity: 0;
+  visibility: hidden;
+  transition: .1s ease;
+  display: flex;
+  justify-content: center;
+}
+
+.person:hover {
+  background-color: #EEEEEE;
+  border-radius: 12px;
+
+}
+
+.person:hover .extra {
+  opacity: 1;
+  visibility: visible;
+
+}
+
+.photo {
+  box-sizing: border-box;
+  position: relative;
+
+    &__img {
+      width: 100%; 
+      border-radius: 50%;
+      width: $card-width;
+      object-fit: cover;
+  }
+}
+
+.name {
+  font-weight: 700;
+  font-size: 20px;
+  color: #2F4F4F;
+  display: flex;
+  justify-content: center;
+}
+
+.rank {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #8B0000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  position: absolute;
+  top:100;
+  left: 160;
+}
+
+
